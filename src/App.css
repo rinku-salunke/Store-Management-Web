@@ -1,0 +1,21 @@
+.app {
+  background-image: url('./assets/store-bg3.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* Make form cards mobile-friendly */
+.card {
+  border-radius: 12px;
+}
+
+/* Reduce padding on small screens */
+@media (max-width: 576px) {
+  .card {
+    padding: 1rem !important;
+  }
+  h1, h2 {
+    font-size: 1.4rem;
+  }
+}
